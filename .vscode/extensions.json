@@ -1,0 +1,19 @@
+{
+    "recommendations": [
+        "yzhang.markdown-all-in-one",
+        "davidanson.vscode-markdownlint",
+        "bierner.markdown-mermaid",
+        "bierner.markdown-emoji",
+        "bierner.markdown-footnotes",
+        "bierner.markdown-yaml-preamble"
+    ],
+    "unwantedRecommendations": [
+        "vscjava.vscode-java-pack",
+        "redhat.java",
+        "ms-dotnettools.vscode-dotnet-runtime",
+        "ms-python.python",
+        "ms-toolsai.jupyter",
+        "golang.go",
+        "rust-lang.rust-analyzer"
+    ]
+}
